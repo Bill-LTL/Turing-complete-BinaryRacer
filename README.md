@@ -1,19 +1,3 @@
-# 图灵完备-二进制速算家
-
-#### 介绍
-B站视频：https://www.bilibili.com/video/BV1yZ421m7xp
-成功视频：https://www.bilibili.com/video/BV13u4m1A7Fr
-
-感谢 小渊xyz、_cocca、bili_83052421245、惕疑、太阳真的菜等几位B站大佬！
-
-#### 使用说明
-
-1. 所有文件全部下载
-2. 看视频
-
-# 2026.08.11更新3.1版
-详见B站图文
-
 ## 上游来源与本次移植
 
 本项目基于 [上游 Turing-Complete 项目](https://gitee.com/z1z2z3123/Turing-Complete) 修改。上游 README 中列出的项目说明、视频链接及致谢属于原项目内容，本次移植继续保留。项目许可证为仓库中的木兰宽松许可证第 2 版（Mulan PSL v2）；再分发时请一并保留许可证及原有版权、商标、专利和免责声明信息。
